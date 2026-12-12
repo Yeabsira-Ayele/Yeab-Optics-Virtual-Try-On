@@ -1,0 +1,7 @@
+node_modules
+.next
+out
+preview-dist
+public/models/*.task
+public/mediapipe
+*.tsbuildinfo

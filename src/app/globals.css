@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+@theme {
+  --color-paper: #f7f4ee;
+  --color-ink: #12302f;
+  --color-teal: #0f5c5a;
+  --color-amber: #e9a23b;
+}
+
+html, body { height: 100%; }
+body { background: var(--color-paper); color: var(--color-ink); font-family: ui-rounded, "Nunito", system-ui, sans-serif; }
